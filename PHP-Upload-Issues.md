@@ -5,6 +5,8 @@ References:
 1. https://github.com/muaz-khan/WebRTC-Experiment/issues/224#issuecomment-46087136
 2. https://github.com/muaz-khan/WebRTC-Experiment/issues/281
 
+## `.htaccess` solution
+
 It is a common case among all PHP default installations. You should define following values in `.htaccess` file if you've root-level privileges.
 
 ```
@@ -16,6 +18,8 @@ php_value upload_max_filesize 500M
 php_value post_max_size 500M
 </IfModule>
 ```
+
+## `php.ini` solution
 
 Above technique rarely works on Amazon EC2. You need to login as root-user to the terminal; then search for all `php.ini` files:
 
@@ -59,6 +63,12 @@ Remember, NEVER forget "max_execution_time" because usually ffmpeg execution pro
 `:wq` command can be used to save changes and close editing mode. You need to type this command in "replace" mode. 
 
 Note: You can navigate between `insert` and `replace` modes by simply pressing `insert` key.
+
+## After modifying `php.ini`
+
+You MUST restart/reboot appache server to make sure new changes are applied.
+
+## Then
 
 Please don't forget to set a temporary PHP page where you can check [PHP-info](http://www.php.net//manual/en/function.phpinfo.php):
 
