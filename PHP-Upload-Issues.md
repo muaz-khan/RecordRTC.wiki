@@ -24,7 +24,7 @@ php_value post_max_size 500M
 Above technique rarely works on Amazon EC2. You need to login as root-user to the terminal; then search for all `php.ini` files:
 
 ```
-find / -name "php.ini"
+find /etc/ -name "php.ini"
 ```
 
 There should be `php.ini` file located in your appache installation directory. Its location varies for each installation that's why you should check all `php.ini` files.
