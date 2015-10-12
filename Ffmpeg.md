@@ -10,7 +10,7 @@ Here is how to install ffmpeg on Mac OSX:
 
 ```
 # Make sure you have homebrew installed. Then run following command:
-brew install ffmpeg --with-libvpx --with-theora --whit-libogg --with-libvorbis
+brew install ffmpeg --with-libvpx --with-theora --with-libogg --with-libvorbis
 ```
 
 Sometimes ffmpeg installations miss to copy `libz.so.1`. Here is how to fix such issues:
