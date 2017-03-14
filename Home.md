@@ -1,1 +1,7 @@
-Welcome to the RecordRTC wiki!
+1. [PHP Upload Issues](https://github.com/muaz-khan/RecordRTC/wiki/PHP-Upload-Issues)
+2. [Get Synced WAV WebM](https://github.com/muaz-khan/RecordRTC/wiki/Get-Synced-WAV-WebM)
+3. [Ffmpeg](https://github.com/muaz-khan/RecordRTC/wiki/Ffmpeg)
+
+Documentation: http://recordrtc.org/
+
+Detailed documentation: https://github.com/muaz-khan/RecordRTC
