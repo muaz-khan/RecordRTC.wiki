@@ -42,3 +42,11 @@ E.g. here:
 
 1. https://github.com/muaz-khan/RecordRTC/blob/master/RecordRTC-to-Nodejs/merger.bat#L2
 2. https://github.com/muaz-khan/RecordRTC/blob/master/PHP-and-FFmpeg/save.php#L70
+
+# Merge Screen And Camera Into Single WebM
+
+```sh
+ffmpeg -y -i video.webm -i screen.webm -filter_complex "[0:v]setpts=PTS-STARTPTS, pad=iw:ih[bg]; [1:v]scale=320:240,setpts=PTS-STARTPTS[fg]; [bg][fg]overlay=main_w-overlay_w-10:main_h-overlay_h-10" videoPlusScreenInSingleFile.webm
+```
+
+Now both video+screen will be played in parallel. Video will overlay the screen, and will be displayed as a small video on bottom-right corner of screen.
