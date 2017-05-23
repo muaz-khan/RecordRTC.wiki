@@ -1,4 +1,8 @@
 > This wiki-page explains how to upload recorded "blobs" to youtube.com.
+> 
+> ### This wiki page is part of following demo:
+>
+> https://github.com/muaz-khan/RecordRTC/blob/master/index.html
 
 ### Login to Google console
 
