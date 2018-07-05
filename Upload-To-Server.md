@@ -23,6 +23,10 @@ $.post(data, successCallback); // upload using jQuery or XMLHTTPRequest
 
 **Java upload:** `someone created a demo. need to find and refer here`
 
+# Upload to YouTube
+
+* https://github.com/muaz-khan/RecordRTC/wiki/Upload-to-YouTube
+
 # TODO
 
 Please contribute to add all non-PHP uploading demos/tutorials here. E.g. upload to Java, upload to ASP.NET etc.
