@@ -83,6 +83,12 @@ phpinfo();
 
 Now, open that PHP page and search for all above values e.g. `post_max_size` etc.
 
-=
+## File Permissions
+
+```sh
+[sudo] chmod 755 ./uploads
+[sudo] chown -R www-data:www-data ./uploads
+[sudo] chown -R apache:apache ./uploads
+```
 
 *P.S. Sometimes you need to manually set read/write access for directories like "uploads" however your demo has privileges to read/write WAV/WebM files in uploads directory.*
