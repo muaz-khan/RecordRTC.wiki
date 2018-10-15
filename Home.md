@@ -4,6 +4,7 @@
 4. [Upload to YouTube](https://github.com/muaz-khan/RecordRTC/wiki/Upload-to-YouTube)
 5. [Upload to Server](https://github.com/muaz-khan/RecordRTC/wiki/Upload-To-Server)
 6. [RecordRTC on AngularJs](https://github.com/muaz-khan/RecordRTC/wiki/RecordRTC-on-AngularJs)
+7. [Record Multiple Streams Into Single File](https://github.com/muaz-khan/RecordRTC/wiki/Record-Multiple-Streams-Into-Single-File)
 
 Documentation: http://recordrtc.org/
 
