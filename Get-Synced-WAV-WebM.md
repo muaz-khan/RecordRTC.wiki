@@ -1,3 +1,5 @@
+# [DEPRECATED] because MediaRecorder API is supported everywhere!
+
 > This wiki page explains how to get synced audio/video.
 >
 > Here "synced" means, both audio/video will be having equal recording length.
